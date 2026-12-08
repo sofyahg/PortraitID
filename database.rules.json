@@ -1,0 +1,30 @@
+{
+  "rules": {
+    "Users_Profile_Info": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid && newData.exists()",
+        ".validate": "newData.hasChildren(['name','bio'])",
+        "name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40" },
+        "bio": { ".validate": "newData.isString() && newData.val().length <= 120" },
+        "avatarUrl": { ".validate": "newData.isString() && newData.val().length <= 2048" },
+        "$other": { ".validate": false }
+      }
+    },
+    "Dialogs": {
+      "$first": {
+        "$second": {
+          ".read": "auth != null && (auth.uid === $first || auth.uid === $second)",
+          "$message": {
+            ".write": "auth != null && (auth.uid === $first || auth.uid === $second) && $first !== $second && !data.exists() && newData.exists()",
+            ".validate": "newData.hasChildren(['sender','body','sentAt'])",
+            "sender": { ".validate": "newData.val() === auth.uid" },
+            "body": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 1000" },
+            "sentAt": { ".validate": "newData.isNumber()" },
+            "$other": { ".validate": false }
+          }
+        }
+      }
+    }
+  }
+}
