@@ -44,8 +44,8 @@ final class Backend {
         }
         auth = FirebaseAuth.getInstance(app);
         database = FirebaseDatabase.getInstance(app, BuildConfig.DATABASE_URL);
-        storage = FirebaseStorage.getInstance(app);
-        storage.setMaxUploadRetryTimeMillis(20_000);
+        storage = BuildConfig.USE_FIREBASE_STORAGE ? FirebaseStorage.getInstance(app) : null;
+        if (storage != null) storage.setMaxUploadRetryTimeMillis(20_000);
         if (BuildConfig.LOCAL_FIREBASE) {
             String host = "10.0.2.2";
             auth.useEmulator(host, 9099);
@@ -62,18 +62,22 @@ final class Backend {
         database.goOnline();
     }
 
-    Task<Void> saveProfile(String uid, String name, String bio, byte[] avatar) {
+    Task<Void> saveProfile(String uid, String name, String bio, android.graphics.Bitmap avatar) {
         Map<String, Object> values = new HashMap<>();
         values.put("name", name);
         values.put("bio", bio);
         DatabaseReference profile = profiles.child(uid);
         if (avatar == null) return profile.updateChildren(values);
+        if (storage == null) {
+            values.put("avatarUrl", Photos.inlineAvatar(avatar));
+            return profile.updateChildren(values);
+        }
 
         StorageReference file = storage.getReference()
                 .child("avatars").child(uid).child(UUID.randomUUID() + ".jpg");
         StorageMetadata metadata = new StorageMetadata.Builder()
                 .setContentType("image/jpeg").setCacheControl("public,max-age=86400").build();
-        return file.putBytes(avatar, metadata)
+        return file.putBytes(Photos.jpeg(avatar), metadata)
                 .onSuccessTask(upload -> file.getDownloadUrl())
                 .onSuccessTask(url -> {
                     values.put("avatarUrl", url.toString());

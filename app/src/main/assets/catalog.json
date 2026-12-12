@@ -1,0 +1,1082 @@
+[
+  {
+    "name": "Тейлор Свифт",
+    "description": "Певица",
+    "portrait": "catalog/taylor_swift.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "iHeartRadioCA"
+  },
+  {
+    "name": "Адель",
+    "description": "Певица",
+    "portrait": "catalog/adele.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Marc E."
+  },
+  {
+    "name": "Бейонсе",
+    "description": "Певица",
+    "portrait": "catalog/beyonce.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Raph_PH"
+  },
+  {
+    "name": "Леди Гага",
+    "description": "Певица и актриса",
+    "portrait": "catalog/lady_gaga.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden%27s_inauguration_(cropped_5).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Carlos M. Vazquez II"
+  },
+  {
+    "name": "Рианна",
+    "description": "Певица",
+    "portrait": "catalog/rihanna.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "SIGMA"
+  },
+  {
+    "name": "Билли Айлиш",
+    "description": "Певица",
+    "portrait": "catalog/billie_eilish.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Raph_PH"
+  },
+  {
+    "name": "Селена Гомес",
+    "description": "Певица и актриса",
+    "portrait": "catalog/selena_gomez.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Frank Sun"
+  },
+  {
+    "name": "Шакира",
+    "description": "Певица",
+    "portrait": "catalog/shakira.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_03_(cropped)02.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Junta de Andalucía"
+  },
+  {
+    "name": "Эд Ширан",
+    "description": "Певец",
+    "portrait": "catalog/ed_sheeran.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_(3x4_crop).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Number 10"
+  },
+  {
+    "name": "Бруно Марс",
+    "description": "Певец",
+    "portrait": "catalog/bruno_mars.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "slgckgc"
+  },
+  {
+    "name": "Леонардо Ди Каприо",
+    "description": "Актёр",
+    "portrait": "catalog/leonardo_dicaprio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Raph_PH"
+  },
+  {
+    "name": "Том Круз",
+    "description": "Актёр",
+    "portrait": "catalog/tom_cruise.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Kevin Paul"
+  },
+  {
+    "name": "Скарлетт Йоханссон",
+    "description": "Актриса",
+    "portrait": "catalog/scarlett_johansson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Эмма Уотсон",
+    "description": "Актриса",
+    "portrait": "catalog/emma_watson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Georges Biard"
+  },
+  {
+    "name": "Анджелина Джоли",
+    "description": "Актриса",
+    "portrait": "catalog/angelina_jolie.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Киану Ривз",
+    "description": "Актёр",
+    "portrait": "catalog/keanu_reeves.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Gabriel Hutchinson"
+  },
+  {
+    "name": "Дуэйн Джонсон",
+    "description": "Актёр",
+    "portrait": "catalog/dwayne_johnson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Зендея",
+    "description": "Актриса",
+    "portrait": "catalog/zendaya.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "PhilipRomano"
+  },
+  {
+    "name": "Джеки Чан",
+    "description": "Актёр",
+    "portrait": "catalog/jackie_chan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Segolene Liger"
+  },
+  {
+    "name": "Морган Фримен",
+    "description": "Актёр",
+    "portrait": "catalog/morgan_freeman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "U.S. Secretary of Defense"
+  },
+  {
+    "name": "Криштиану Роналду",
+    "description": "Футболист",
+    "portrait": "catalog/cristiano_ronaldo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bryan Berlin"
+  },
+  {
+    "name": "Лионель Месси",
+    "description": "Футболист",
+    "portrait": "catalog/lionel_messi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bryan Berlin"
+  },
+  {
+    "name": "Серена Уильямс",
+    "description": "Теннисистка",
+    "portrait": "catalog/serena_williams.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "AndrewHenkelman"
+  },
+  {
+    "name": "Роджер Федерер",
+    "description": "Теннисист",
+    "portrait": "catalog/roger_federer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Tatiana from Moscow, Russia"
+  },
+  {
+    "name": "Симона Байлз",
+    "description": "Гимнастка",
+    "portrait": "catalog/simone_biles.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Ocoudis"
+  },
+  {
+    "name": "Альберт Эйнштейн",
+    "description": "Физик",
+    "portrait": "catalog/albert_einstein.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "Oren Jack Turner"
+  },
+  {
+    "name": "Илон Маск",
+    "description": "Предприниматель",
+    "portrait": "catalog/elon_musk.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Gage Skidmore"
+  },
+  {
+    "name": "Билл Гейтс",
+    "description": "Предприниматель",
+    "portrait": "catalog/bill_gates.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Bogdan Hoyaux / European Union"
+  },
+  {
+    "name": "Стив Джобс",
+    "description": "Предприниматель",
+    "portrait": "catalog/steve_jobs.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010_(cropped_6).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Matthew Yohe"
+  },
+  {
+    "name": "Льюис Хэмилтон",
+    "description": "Автогонщик",
+    "portrait": "catalog/lewis_hamilton.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg",
+    "license": "OGL 3",
+    "licenseUrl": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+    "credit": "Picture by Lauren Hurley / No 10 Downing Street"
+  },
+  {
+    "name": "Брэд Питт",
+    "description": "Актёр",
+    "portrait": "catalog/brad_pitt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Джонни Депп",
+    "description": "Актёр",
+    "portrait": "catalog/johnny_depp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Уилл Смит",
+    "description": "Актёр",
+    "portrait": "catalog/will_smith.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "TechCrunch"
+  },
+  {
+    "name": "Том Хэнкс",
+    "description": "Актёр",
+    "portrait": "catalog/tom_hanks.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Raph_PH"
+  },
+  {
+    "name": "Роберт Дауни — младший",
+    "description": "Актёр",
+    "portrait": "catalog/robert_downey_jr.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "PhilipRomano"
+  },
+  {
+    "name": "Крис Хемсворт",
+    "description": "Актёр",
+    "portrait": "catalog/chris_hemsworth.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Kevin Paul"
+  },
+  {
+    "name": "Крис Эванс",
+    "description": "Актёр",
+    "portrait": "catalog/chris_evans_actor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chris_Evans_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Sara Komatsu"
+  },
+  {
+    "name": "Райан Рейнольдс",
+    "description": "Актёр",
+    "portrait": "catalog/ryan_reynolds.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Dick Thomas Johnson from Tokyo, Japan"
+  },
+  {
+    "name": "Хью Джекман",
+    "description": "Актёр",
+    "portrait": "catalog/hugh_jackman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bryan Berlin"
+  },
+  {
+    "name": "Тимоти Шаламе",
+    "description": "Актёр",
+    "portrait": "catalog/timothee_chalamet.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Роберт Паттинсон",
+    "description": "Актёр",
+    "portrait": "catalog/robert_pattinson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(3x4_cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Colleen Sturtevant"
+  },
+  {
+    "name": "Дэниел Рэдклифф",
+    "description": "Актёр",
+    "portrait": "catalog/daniel_radcliffe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "PhilipRomano"
+  },
+  {
+    "name": "Киллиан Мёрфи",
+    "description": "Актёр",
+    "portrait": "catalog/cillian_murphy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Netflix"
+  },
+  {
+    "name": "Педро Паскаль",
+    "description": "Актёр",
+    "portrait": "catalog/pedro_pascal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bryan Berlin"
+  },
+  {
+    "name": "Бенедикт Камбербэтч",
+    "description": "Актёр",
+    "portrait": "catalog/benedict_cumberbatch.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Харрисон Форд",
+    "description": "Актёр",
+    "portrait": "catalog/harrison_ford.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Kevin Paul"
+  },
+  {
+    "name": "Сэмюэл Л. Джексон",
+    "description": "Актёр",
+    "portrait": "catalog/samuel_l_jackson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Philip Romano"
+  },
+  {
+    "name": "Дензел Вашингтон",
+    "description": "Актёр",
+    "portrait": "catalog/denzel_washington.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Gabriel Hutchinson"
+  },
+  {
+    "name": "Брюс Уиллис",
+    "description": "Актёр",
+    "portrait": "catalog/bruce_willis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Gage Skidmore"
+  },
+  {
+    "name": "Арнольд Шварценеггер",
+    "description": "Актёр",
+    "portrait": "catalog/arnold_schwarzenegger.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bernhard Holub"
+  },
+  {
+    "name": "Сильвестр Сталлоне",
+    "description": "Актёр",
+    "portrait": "catalog/sylvester_stallone.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "The White House"
+  },
+  {
+    "name": "Дженнифер Лоуренс",
+    "description": "Актриса",
+    "portrait": "catalog/jennifer_lawrence.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Ciné Zooms 2"
+  },
+  {
+    "name": "Марго Робби",
+    "description": "Актриса",
+    "portrait": "catalog/margot_robbie.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credit": "Ondine Goat"
+  },
+  {
+    "name": "Натали Портман",
+    "description": "Актриса",
+    "portrait": "catalog/natalie_portman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:NataliePortman.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Colleen Sturtevant"
+  },
+  {
+    "name": "Энн Хэтэуэй",
+    "description": "Актриса",
+    "portrait": "catalog/anne_hathaway.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "PhilipRomano"
+  },
+  {
+    "name": "Мерил Стрип",
+    "description": "Актриса",
+    "portrait": "catalog/meryl_streep.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Ministry of culture, sports and Tourism- Lee Jeong-woo"
+  },
+  {
+    "name": "Джулия Робертс",
+    "description": "Актриса",
+    "portrait": "catalog/julia_roberts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Colleen Sturtevant"
+  },
+  {
+    "name": "Сандра Буллок",
+    "description": "Актриса",
+    "portrait": "catalog/sandra_bullock.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Kevin Paul"
+  },
+  {
+    "name": "Николь Кидман",
+    "description": "Актриса",
+    "portrait": "catalog/nicole_kidman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Martin Kraft"
+  },
+  {
+    "name": "Эмма Стоун",
+    "description": "Актриса",
+    "portrait": "catalog/emma_stone.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Дженна Ортега",
+    "description": "Актриса",
+    "portrait": "catalog/jenna_ortega.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63799_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Галь Гадот",
+    "description": "Актриса",
+    "portrait": "catalog/gal_gadot.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gal_Gadot_by_Gage_Skidmore_3.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Gage Skidmore"
+  },
+  {
+    "name": "Мишель Йео",
+    "description": "Актриса",
+    "portrait": "catalog/michelle_yeoh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Michelle_Yeoh-2268.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Пенелопа Крус",
+    "description": "Актриса",
+    "portrait": "catalog/penelope_cruz.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Penelope_Cruz_Venice_Film_Festival.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Colleen Sturtevant"
+  },
+  {
+    "name": "Сальма Хайек",
+    "description": "Актриса",
+    "portrait": "catalog/salma_hayek.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MKr383631_Salma_Hayek_(Women_In_Motion,_Cannes_2025)_crop.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Martin Kraft"
+  },
+  {
+    "name": "Ана де Армас",
+    "description": "Актриса",
+    "portrait": "catalog/ana_de_armas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ana_de_Armas_(54462619561)_(cropped_3).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Gage Skidmore from Surprise, AZ, United States of America"
+  },
+  {
+    "name": "Ариана Гранде",
+    "description": "Певица",
+    "portrait": "catalog/ariana_grande.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "PhilipRomano"
+  },
+  {
+    "name": "Дуа Липа",
+    "description": "Певица",
+    "portrait": "catalog/dua_lipa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Harald Krichel"
+  },
+  {
+    "name": "Кэти Перри",
+    "description": "Певица",
+    "portrait": "catalog/katy_perry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Katy_Perry_2026_Tribeca_Film_Festival_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Colleen Sturtevant"
+  },
+  {
+    "name": "Мадонна",
+    "description": "Певица",
+    "portrait": "catalog/madonna.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Raph_PH"
+  },
+  {
+    "name": "Майли Сайрус",
+    "description": "Певица",
+    "portrait": "catalog/miley_cyrus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Miley_Cyrus_Primavera19_-226_(48986293772)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Raphael Pour-Hashemi"
+  },
+  {
+    "name": "Дженнифер Лопес",
+    "description": "Певица и актриса",
+    "portrait": "catalog/jennifer_lopez.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_(cropped_3).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Everwest"
+  },
+  {
+    "name": "Бритни Спирс",
+    "description": "Певица",
+    "portrait": "catalog/britney_spears.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Britney_Spears_2013_(Straighten_Crop).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Glenn Francis"
+  },
+  {
+    "name": "Ники Минаж",
+    "description": "Рэперша",
+    "portrait": "catalog/nicki_minaj.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicki_Minaj_2025_(3x4_cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Gage Skidmore from Surprise, AZ, United States of America"
+  },
+  {
+    "name": "Доджа Кэт",
+    "description": "Певица",
+    "portrait": "catalog/doja_cat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Doja_Cat_x_Amazon1.1_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Nate the Director"
+  },
+  {
+    "name": "Оливия Родриго",
+    "description": "Певица",
+    "portrait": "catalog/olivia_rodrigo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Glasto2025-546_(cropped)_2.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Raph_PH"
+  },
+  {
+    "name": "Джастин Тимберлейк",
+    "description": "Певец",
+    "portrait": "catalog/justin_timberlake.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Justin_Timberlake_by_Gage_Skidmore.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Gage Skidmore"
+  },
+  {
+    "name": "Гарри Стайлз",
+    "description": "Певец",
+    "portrait": "catalog/harry_styles.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_(65_of_93)_(52982678051)_(cropped_2).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Raph_PH"
+  },
+  {
+    "name": "The Weeknd",
+    "description": "Певец",
+    "portrait": "catalog/the_weeknd.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Brian Ziff"
+  },
+  {
+    "name": "Эминем",
+    "description": "Рэпер",
+    "portrait": "catalog/eminem.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credit": "Brendan_linden"
+  },
+  {
+    "name": "Канье Уэст",
+    "description": "Рэпер",
+    "portrait": "catalog/kanye_west.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "David Shankbone"
+  },
+  {
+    "name": "Post Malone",
+    "description": "Певец",
+    "portrait": "catalog/post_malone.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Post_Malone_July_2021_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Chrisallmeid"
+  },
+  {
+    "name": "Фаррелл Уильямс",
+    "description": "Музыкант",
+    "portrait": "catalog/pharrell_williams.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pharrell_Williams_2024_(54133384149).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Web Summit/Ramsey Cardy/Sportsfile"
+  },
+  {
+    "name": "Майкл Джексон",
+    "description": "Певец",
+    "portrait": "catalog/michael_jackson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "Matthew Rolston; Distributed by Epic Records"
+  },
+  {
+    "name": "Фредди Меркьюри",
+    "description": "Певец",
+    "portrait": "catalog/freddie_mercury.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Carl Lender"
+  },
+  {
+    "name": "Пол Маккартни",
+    "description": "Музыкант",
+    "portrait": "catalog/paul_mccartney.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MaccaLyricsRFH051121_(15_of_18)_(updated)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Raph_PH"
+  },
+  {
+    "name": "Джон Леннон",
+    "description": "Музыкант",
+    "portrait": "catalog/john_lennon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_(color)_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "Bob Gruen; Distributed by Capitol Records"
+  },
+  {
+    "name": "Элвис Пресли",
+    "description": "Певец",
+    "portrait": "catalog/elvis_presley.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG"
+  },
+  {
+    "name": "Уитни Хьюстон",
+    "description": "Певица",
+    "portrait": "catalog/whitney_houston.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Whitney_Houston_(cropped3).JPEG",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "PH2 Mark Kettenhofen"
+  },
+  {
+    "name": "Селин Дион",
+    "description": "Певица",
+    "portrait": "catalog/celine_dion.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C3%A9line_Dion._La_Plenitude_Arena,_Par%C3%ADs._2026._06_(cropped).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credit": "Dionheart"
+  },
+  {
+    "name": "Неймар",
+    "description": "Футболист",
+    "portrait": "catalog/neymar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bryan Berlin"
+  },
+  {
+    "name": "Килиан Мбаппе",
+    "description": "Футболист",
+    "portrait": "catalog/kylian_mbappe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bryan Berlin"
+  },
+  {
+    "name": "Эрлинг Холанд",
+    "description": "Футболист",
+    "portrait": "catalog/erling_haaland.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Jahrenvisuals"
+  },
+  {
+    "name": "Мохамед Салах",
+    "description": "Футболист",
+    "portrait": "catalog/mohamed_salah.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Bryan Berlin"
+  },
+  {
+    "name": "Майкл Джордан",
+    "description": "Баскетболист",
+    "portrait": "catalog/michael_jordan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "DOD photo by D. Myles Cullen"
+  },
+  {
+    "name": "Коби Брайант",
+    "description": "Баскетболист",
+    "portrait": "catalog/kobe_bryant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_Dec_2014.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Keith Allison"
+  },
+  {
+    "name": "Рафаэль Надаль",
+    "description": "Теннисист",
+    "portrait": "catalog/rafael_nadal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Barcex"
+  },
+  {
+    "name": "Новак Джокович",
+    "description": "Теннисист",
+    "portrait": "catalog/novak_djokovic.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Andymiah"
+  },
+  {
+    "name": "Мария Шарапова",
+    "description": "Теннисистка",
+    "portrait": "catalog/maria_sharapova.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Collision_2024_-_VR7_1035_(53801820852)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Collision Conf"
+  },
+  {
+    "name": "Майкл Фелпс",
+    "description": "Пловец",
+    "portrait": "catalog/michael_phelps.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "Agência Brasil Fotografias"
+  },
+  {
+    "name": "Мухаммед Али",
+    "description": "Боксёр",
+    "portrait": "catalog/muhammad_ali.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "Ira Rosenberg"
+  },
+  {
+    "name": "Конор Макгрегор",
+    "description": "Боец ММА",
+    "portrait": "catalog/conor_mcgregor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Conor_McGregor_2025.jpeg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "U.S. Secretary of Defense"
+  },
+  {
+    "name": "Хабиб Нурмагомедов",
+    "description": "Боец ММА",
+    "portrait": "catalog/khabib_nurmagomedov.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Khabib_nurmagomedov.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Airotcivss"
+  },
+  {
+    "name": "Александр Овечкин",
+    "description": "Хоккеист",
+    "portrait": "catalog/alexander_ovechkin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Ovechkin_(49479646361)_(1).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "All-Pro Reels from District of Columbia, USA"
+  },
+  {
+    "name": "Уэйн Гретцки",
+    "description": "Хоккеист",
+    "portrait": "catalog/wayne_gretzky.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Andrew_Scheer_with_Wayne_Gretzky_(48055697168)_(cropped).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credit": "Andre Forget - Andrew Scheer"
+  },
+  {
+    "name": "Макс Ферстаппен",
+    "description": "Автогонщик",
+    "portrait": "catalog/max_verstappen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Steffen Prößdorf"
+  },
+  {
+    "name": "Шарль Леклер",
+    "description": "Автогонщик",
+    "portrait": "catalog/charles_leclerc.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Leclerc_at_the_2026_Cannes_Film_Festival_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Gabriel Hutchinson"
+  },
+  {
+    "name": "Юрий Гагарин",
+    "description": "Космонавт",
+    "portrait": "catalog/yuri_gagarin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_(cropped)_2.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "Александр Моклецов / СовИнформБюро"
+  },
+  {
+    "name": "Опра Уинфри",
+    "description": "Телеведущая",
+    "portrait": "catalog/oprah_winfrey.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_2016.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "US Embassy  South Africa"
+  },
+  {
+    "name": "Марк Цукерберг",
+    "description": "Предприниматель",
+    "portrait": "catalog/mark_zuckerberg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "The White House"
+  },
+  {
+    "name": "Джефф Безос",
+    "description": "Предприниматель",
+    "portrait": "catalog/jeff_bezos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "credit": "SECWAR"
+  },
+  {
+    "name": "Алла Пугачёва",
+    "description": "Певица",
+    "portrait": "catalog/alla_pugacheva.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BB%D0%B0_%D0%9F%D1%83%D0%B3%D0%B0%D1%87%D0%B5%D0%B2%D0%B0_%D0%BD%D0%B0_%D1%84%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D0%B5_%D0%A1%D0%BB%D0%BE%D0%B2%D0%BE_%D0%9D%D0%BE%D0%B2%D0%BE_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "DedaSasha"
+  },
+  {
+    "name": "Дима Билан",
+    "description": "Певец",
+    "portrait": "catalog/dima_bilan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82_40._%D0%94%D0%B8%D0%BC%D0%B0_%D0%91%D0%B8%D0%BB%D0%B0%D0%BD._%D0%B2_%D0%A1%D0%9F%D0%B1_(15).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Okras"
+  },
+  {
+    "name": "Земфира",
+    "description": "Певица",
+    "portrait": "catalog/zemfira.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D0%B0_%D0%BD%D0%B0_%D0%B2%D1%8B%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8_1_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%D0%B2_%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%BC.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Marina Zakharova"
+  },
+  {
+    "name": "Сергей Лазарев",
+    "description": "Певец",
+    "portrait": "catalog/sergey_lazarev.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ESC2016_-_Russia_Meet_%26_Greet_08_(crop).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Albin Olsson"
+  },
+  {
+    "name": "Константин Хабенский",
+    "description": "Актёр",
+    "portrait": "catalog/konstantin_khabensky.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%A5%D0%B0%D0%B1%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_2022_crop.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Svklimkin"
+  },
+  {
+    "name": "Светлана Ходченкова",
+    "description": "Актриса",
+    "portrait": "catalog/svetlana_khodchenkova.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A5%D0%BE%D0%B4%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%D0%B0_%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%D0%B0_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2%D0%BD%D0%B0_2017.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Aleksandr Veprev"
+  },
+  {
+    "name": "Юлия Пересильд",
+    "description": "Актриса",
+    "portrait": "catalog/yulia_peresild.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BB%D0%B8%D1%8F_%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BB%D1%8C%D0%B4_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Svklimkin"
+  },
+  {
+    "name": "Александр Петров",
+    "description": "Актёр",
+    "portrait": "catalog/alexander_petrov_actor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Petrov_at_Russian_Film_Week_USA_(Quintin_Soloviev).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Quintin Soloviev"
+  },
+  {
+    "name": "Милош Бикович",
+    "description": "Актёр",
+    "portrait": "catalog/milos_bikovic.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Milos_Bikovic_2019_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Balkan Photos"
+  }
+]

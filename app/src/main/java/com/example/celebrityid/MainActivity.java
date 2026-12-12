@@ -45,7 +45,7 @@ public final class MainActivity extends Activity {
     private final LruCache<String, Bitmap> avatars = new LruCache<>(12);
     private final Handler connectionHandler = new Handler(Looper.getMainLooper());
     private final Runnable reconnectIfNeeded = this::reconnectIfNeeded;
-    private final Bitmap[] catalogImages = new Bitmap[Recognition.PORTRAITS.length];
+    private final LruCache<String, Bitmap> catalogImages = new LruCache<>(4);
     private Page page = Page.SCAN;
     private Backend backend;
     private Recognition recognition;
@@ -76,6 +76,9 @@ public final class MainActivity extends Activity {
     private EditText bioEdit;
     private TextView saveButton;
     private TextView profileStatus;
+    private TextView loginStatus;
+    private TextView loginButton;
+    private TextView registerButton;
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -158,7 +161,7 @@ public final class MainActivity extends Activity {
 
     private void scanScreen() {
         LinearLayout content = scroll();
-        title(content, "Распознавание", "Сравните портрет с двумя публичными фигурами из встроенного каталога.");
+        title(content, "Распознавание", "Сравните портрет со встроенным каталогом. Фото остаётся на устройстве.");
         LinearLayout card = panel(INK);
         TextView mark = label("ЛОКАЛЬНЫЙ АНАЛИЗ", 11, LIME, true);
         mark.setLetterSpacing(0.13f);
@@ -181,27 +184,36 @@ public final class MainActivity extends Activity {
         TextView sample = button("Проверить на примере", WHITE, INK, () -> scan(null));
         sample.setEnabled(!scanning);
         add(content, sample, 9);
-        add(content, label("Каталог", 20, INK, true), 20);
+        add(content, label("Каталог · " + recognition.catalog.size() + " персон", 20, INK, true), 20);
         LinearLayout grid = row();
-        for (int i = 0; i < Recognition.NAMES.length; i++) {
+        for (int i = Math.min(2, recognition.catalog.size() - 2); i < Math.min(4, recognition.catalog.size()); i++) {
+            Recognition.Celebrity person = recognition.catalog.get(i);
             LinearLayout tile = panel(WHITE);
             ImageView image = picture(12);
             try {
-                if (catalogImages[i] == null) {
-                    Bitmap portrait = Photos.asset(getAssets(), Recognition.PORTRAITS[i]);
+                Bitmap preview = catalogImages.get(person.portrait());
+                if (preview == null) {
+                    Bitmap portrait = Photos.asset(getAssets(), person.portrait());
                     int height = Math.min(portrait.getHeight(), portrait.getWidth() * 3 / 4);
-                    catalogImages[i] = Bitmap.createBitmap(portrait, 0, 0, portrait.getWidth(), height);
+                    preview = Bitmap.createBitmap(portrait, 0, 0, portrait.getWidth(), height);
+                    catalogImages.put(person.portrait(), preview);
                 }
-                image.setImageBitmap(catalogImages[i]);
+                image.setImageBitmap(preview);
             }
             catch (Exception error) { android.util.Log.w("PortraitID", "Catalog image", error); }
             sized(tile, image, dp(100), 0);
-            add(tile, label(Recognition.NAMES[i], 15, INK, true), 8);
+            add(tile, label(person.name(), 15, INK, true), 8);
             LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(0, -2, 1);
-            params.rightMargin = dp(i == 0 ? 8 : 0);
+            params.rightMargin = dp(grid.getChildCount() == 0 ? 8 : 0);
             grid.addView(tile, params);
         }
         add(content, grid, 9);
+        add(content, button("Весь каталог", WHITE, INK, () -> {
+            String[] names = recognition.catalog.stream().map(Recognition.Celebrity::name).toArray(String[]::new);
+            java.util.Arrays.sort(names, java.text.Collator.getInstance(java.util.Locale.forLanguageTag("ru")));
+            new android.app.AlertDialog.Builder(this).setTitle("Знаменитости")
+                    .setItems(names, null).setPositiveButton("Закрыть", null).show();
+        }), 9);
     }
 
     private void scan(Uri uri) {
@@ -218,8 +230,8 @@ public final class MainActivity extends Activity {
             try {
                 image = uri == null ? Photos.asset(getAssets(), "obama2.jpg") : Photos.read(getContentResolver(), uri);
                 int match = recognition.match(image).index();
-                title = match < 0 ? "Совпадение не найдено" : Recognition.NAMES[match];
-                detail = match < 0 ? "В каталоге нет уверенного кандидата." : Recognition.DESCRIPTIONS[match];
+                title = match < 0 ? "Совпадение не найдено" : recognition.catalog.get(match).name();
+                detail = match < 0 ? "В каталоге нет уверенного кандидата." : recognition.catalog.get(match).description();
             } catch (IllegalArgumentException error) {
                 title = "Проверьте портрет";
                 detail = error.getMessage();
@@ -487,8 +499,7 @@ public final class MainActivity extends Activity {
         profileStatus.setText("Сохраняем изменения в Firebase.");
         photos.execute(() -> {
             try {
-                byte[] jpeg = avatar == null ? null : Photos.jpeg(avatar);
-                backend.saveProfile(owner, name, bio, jpeg).addOnCompleteListener(result ->
+                backend.saveProfile(owner, name, bio, avatar).addOnCompleteListener(result ->
                         saved(result.isSuccessful() ? null : result.getException()));
             } catch (Exception error) {
                 runOnUiThread(() -> saved(error));
@@ -525,10 +536,16 @@ public final class MainActivity extends Activity {
         EditText password = input("Пароль от шести символов", 128, InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
         add(card, email, 0);
         add(card, password, 8);
-        add(card, button("Войти", INK, LIME, () -> login(email.getText().toString(),
-                password.getText().toString(), false, false)), 11);
-        add(card, button("Создать аккаунт", PAPER, INK, () -> login(email.getText().toString(),
-                password.getText().toString(), true, false)), 8);
+        loginButton = button("Войти", INK, LIME, () -> login(email.getText().toString(),
+                password.getText().toString(), false, false));
+        registerButton = button("Создать аккаунт", PAPER, INK, () -> login(email.getText().toString(),
+                password.getText().toString(), true, false));
+        loginStatus = label("", 14, MUTED, false);
+        loginStatus.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        add(card, loginButton, 11);
+        add(card, registerButton, 8);
+        add(card, loginStatus, 8);
+        showLoginStatus(signingIn ? "Подключаемся…" : "");
         add(content, card, 14);
         if (BuildConfig.LOCAL_FIREBASE) {
             add(content, label("Учебные аккаунты", 19, INK, true), 18);
@@ -542,24 +559,50 @@ public final class MainActivity extends Activity {
     private void login(String address, String password, boolean register, boolean demo) {
         if (signingIn) return;
         String email = address.trim();
-        if (!email.contains("@") || password.length() < 6) {
-            toast("Введите почту и пароль от шести символов.");
+        if (!android.util.Patterns.EMAIL_ADDRESS.matcher(email).matches() || password.length() < 6) {
+            showLoginStatus("Введите действительный адрес почты и пароль от шести символов.");
             return;
         }
         signingIn = true;
+        showLoginStatus(register ? "Создаём аккаунт…" : "Выполняем вход…");
         (register ? backend.auth.createUserWithEmailAndPassword(email, password) :
                 backend.auth.signInWithEmailAndPassword(email, password)).addOnCompleteListener(result -> {
             if (isDestroyed()) return;
             signingIn = false;
             if (!result.isSuccessful()) {
                 if (!register && demo) login(email, password, true, true);
-                else toast("Ошибка входа. " + result.getException().getLocalizedMessage());
+                else showLoginStatus(authError(result.getException()));
                 return;
             }
             uid = result.getResult().getUser().getUid();
             observeAccount();
             show(Page.PROFILE);
         });
+    }
+
+    private void showLoginStatus(String message) {
+        if (page != Page.LOGIN || loginStatus == null) return;
+        loginStatus.setText(message);
+        loginButton.setEnabled(!signingIn);
+        registerButton.setEnabled(!signingIn);
+    }
+
+    private String authError(Exception failure) {
+        if (failure instanceof com.google.firebase.FirebaseNetworkException) {
+            return "Проверьте интернет и повторите попытку.";
+        }
+        if (failure instanceof com.google.firebase.auth.FirebaseAuthException authFailure) {
+            return switch (authFailure.getErrorCode()) {
+                case "ERROR_EMAIL_ALREADY_IN_USE" -> "Эта почта уже зарегистрирована. Используйте кнопку «Войти».";
+                case "ERROR_WRONG_PASSWORD", "ERROR_INVALID_CREDENTIAL", "ERROR_USER_NOT_FOUND",
+                     "ERROR_INVALID_LOGIN_CREDENTIALS" -> "Проверьте почту и пароль.";
+                case "ERROR_WEAK_PASSWORD" -> "Выберите более надёжный пароль.";
+                case "ERROR_OPERATION_NOT_ALLOWED" -> "Вход по почте отключён в настройках Firebase.";
+                case "ERROR_TOO_MANY_REQUESTS" -> "Слишком много попыток. Попробуйте позже.";
+                default -> "Не удалось выполнить запрос. Код Firebase: " + authFailure.getErrorCode();
+            };
+        }
+        return "Не удалось выполнить запрос. Повторите попытку.";
     }
 
     private void detachAccount() {
@@ -627,6 +670,24 @@ public final class MainActivity extends Activity {
         view.setImageResource(android.R.drawable.ic_menu_myplaces);
         view.setColorFilter(INK);
         if (address.isEmpty()) return;
+        if (address.startsWith(Photos.INLINE_AVATAR) && address.length() <= 2048) {
+            try {
+                byte[] bytes = android.util.Base64.decode(
+                        address.substring(Photos.INLINE_AVATAR.length()), android.util.Base64.NO_WRAP);
+                BitmapFactory.Options bounds = new BitmapFactory.Options();
+                bounds.inJustDecodeBounds = true;
+                BitmapFactory.decodeByteArray(bytes, 0, bytes.length, bounds);
+                if (bounds.outWidth < 1 || bounds.outHeight < 1 || bounds.outWidth > 64 || bounds.outHeight > 64) return;
+                Bitmap bitmap = BitmapFactory.decodeByteArray(bytes, 0, bytes.length);
+                if (bitmap == null) return;
+                avatars.put(address, bitmap);
+                view.clearColorFilter();
+                view.setImageBitmap(bitmap);
+            } catch (IllegalArgumentException ignored) {
+                // A malformed profile picture keeps the default avatar.
+            }
+            return;
+        }
         photos.execute(() -> {
             try {
                 URL url = new URL(address);

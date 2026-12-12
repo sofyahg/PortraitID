@@ -3,7 +3,10 @@ plugins {
     id("com.google.gms.google-services") version "4.4.2" apply false
 }
 
-val localFirebase = providers.gradleProperty("portrait.localFirebase").orElse("true").get().toBooleanStrict()
+val localFirebase = providers.gradleProperty("portrait.localFirebase")
+    .orElse((!file("google-services.json").isFile).toString()).get().toBooleanStrict()
+val useStorage = localFirebase || providers.gradleProperty("portrait.cloudStorage")
+    .orElse("false").get().toBooleanStrict()
 val databaseEndpoint = if (localFirebase) {
     "https://demo-portraitid-default-rtdb.firebaseio.com"
 } else {
@@ -20,11 +23,13 @@ android {
         applicationId = "com.portraitid.app"
         minSdk = 28
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
+        testInstrumentationRunner = "com.example.celebrityid.PortraitSmokeTest"
         manifestPlaceholders["localCleartext"] = localFirebase
         buildConfigField("String", "DATABASE_URL", "\"$databaseEndpoint\"")
         buildConfigField("boolean", "LOCAL_FIREBASE", localFirebase.toString())
+        buildConfigField("boolean", "USE_FIREBASE_STORAGE", useStorage.toString())
     }
 
     buildFeatures { buildConfig = true }

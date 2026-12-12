@@ -12,6 +12,20 @@ import java.io.IOException;
 import java.io.InputStream;
 
 final class Photos {
+    static final String INLINE_AVATAR = "data:image/jpeg;base64,";
+
+    static String inlineAvatar(Bitmap original) {
+        for (int side : new int[]{64, 48, 36, 24}) {
+            Bitmap thumb = Bitmap.createScaledBitmap(original, side, side, true);
+            ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+            if (thumb.compress(Bitmap.CompressFormat.JPEG, 45, bytes)) {
+                String address = INLINE_AVATAR + android.util.Base64.encodeToString(
+                        bytes.toByteArray(), android.util.Base64.NO_WRAP);
+                if (address.length() <= 2048) return address;
+            }
+        }
+        throw new IllegalStateException("Не удалось подготовить миниатюру аватара.");
+    }
     static Bitmap read(ContentResolver resolver, Uri uri) throws IOException {
         return ImageDecoder.decodeBitmap(ImageDecoder.createSource(resolver, uri),
                 (decoder, info, source) -> {

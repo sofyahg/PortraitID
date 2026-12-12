@@ -17,42 +17,60 @@ import com.google.mlkit.vision.face.FaceDetectorOptions;
 import com.google.mlkit.vision.face.FaceLandmark;
 
 import org.tensorflow.lite.Interpreter;
+import org.json.JSONArray;
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.util.List;
+import java.util.ArrayList;
 
 final class Recognition implements AutoCloseable {
     private static final int SIZE = 112;
     private static final double THRESHOLD = 0.60;
     private static final double MARGIN = 0.08;
-    static final String[] NAMES = {"Барак Обама", "Джо Байден"};
-    static final String[] PORTRAITS = {"obama.jpg", "biden.jpg"};
-    static final String[] DESCRIPTIONS = {
-            "44-й президент США · 2009–2017", "46-й президент США · 2021–2025"
-    };
+    record Celebrity(String name, String description, String portrait) {}
 
     record Result(int index, double similarity) {}
 
     private final AssetManager assets;
+    final List<Celebrity> catalog;
     private final FaceDetector detector = FaceDetection.getClient(new FaceDetectorOptions.Builder()
             .setPerformanceMode(FaceDetectorOptions.PERFORMANCE_MODE_ACCURATE)
             .setLandmarkMode(FaceDetectorOptions.LANDMARK_MODE_ALL).build());
     private Interpreter model;
-    private final float[][] references = new float[PORTRAITS.length][];
+    private float[][] references;
 
     Recognition(AssetManager assets) {
         this.assets = assets;
+        List<Celebrity> entries = new ArrayList<>();
+        entries.add(new Celebrity("Барак Обама", "44-й президент США · 2009–2017", "obama.jpg"));
+        entries.add(new Celebrity("Джо Байден", "46-й президент США · 2021–2025", "biden.jpg"));
+        try (InputStream json = assets.open("catalog.json")) {
+            JSONArray list = new JSONArray(new String(readBytes(json), java.nio.charset.StandardCharsets.UTF_8));
+            for (int i = 0; i < list.length(); i++) {
+                var item = list.getJSONObject(i);
+                entries.add(new Celebrity(item.getString("name"), item.getString("description"), item.getString("portrait")));
+            }
+        } catch (Exception error) {
+            android.util.Log.e("PortraitID", "Catalog could not be loaded", error);
+        }
+        catalog = java.util.Collections.unmodifiableList(entries);
     }
 
     Result match(Bitmap photo) throws Exception {
-        float[] input = describe(singleFace(photo));
+        float[] input = describe(faceCrop(photo, false));
+        if (references == null) references = loadIndex();
         int best = -1;
         double top = -1;
         double second = -1;
         for (int i = 0; i < references.length; i++) {
-            if (references[i] == null) references[i] = describe(singleFace(Photos.asset(assets, PORTRAITS[i])));
+            if (references[i] == null) continue;
             double score = cosine(input, references[i]);
             if (score > top) {
                 second = top;
@@ -65,11 +83,56 @@ final class Recognition implements AutoCloseable {
         return new Result(top >= THRESHOLD && top - second >= MARGIN ? best : -1, top);
     }
 
-    private Bitmap singleFace(Bitmap source) throws Exception {
+    private float[][] loadIndex() throws Exception {
+        try (DataInputStream input = new DataInputStream(assets.open("catalog.index"))) {
+            if (input.readInt() != catalog.size()) throw new IOException("Catalog size mismatch");
+            float[][] index = new float[catalog.size()][192];
+            for (int i = 0; i < catalog.size(); i++) {
+                if (!catalog.get(i).portrait().equals(input.readUTF())) throw new IOException("Catalog entry mismatch");
+                for (int j = 0; j < index[i].length; j++) index[i][j] = input.readFloat();
+            }
+            return index;
+        } catch (IOException missingOrInvalidIndex) {
+            return generateIndex();
+        }
+    }
+
+    private float[][] generateIndex() throws Exception {
+        float[][] index = new float[catalog.size()][];
+        List<String> invalid = new ArrayList<>();
+        for (int i = 0; i < catalog.size(); i++) {
+            Celebrity person = catalog.get(i);
+            try {
+                Bitmap photo = Photos.asset(assets, person.portrait());
+                Bitmap face = faceCrop(photo, true);
+                index[i] = describe(face);
+            } catch (IllegalArgumentException error) {
+                invalid.add(person.portrait() + " (" + error.getMessage() + ")");
+            }
+        }
+        if (!invalid.isEmpty()) throw new IOException("Invalid catalog portraits: " + String.join(", ", invalid));
+        return index;
+    }
+
+    void exportIndex(File destination) throws Exception {
+        references = generateIndex();
+        try (DataOutputStream output = new DataOutputStream(new FileOutputStream(destination))) {
+            output.writeInt(catalog.size());
+            for (int i = 0; i < catalog.size(); i++) {
+                output.writeUTF(catalog.get(i).portrait());
+                for (float value : references[i]) output.writeFloat(value);
+            }
+        }
+    }
+
+    private Bitmap faceCrop(Bitmap source, boolean reference) throws Exception {
         List<Face> faces = Tasks.await(detector.process(InputImage.fromBitmap(source, 0)));
         if (faces.isEmpty()) throw new IllegalArgumentException("Лицо не найдено. Выберите более чёткий портрет.");
-        if (faces.size() != 1) throw new IllegalArgumentException("Выберите снимок, на котором ровно одно лицо.");
+        if (faces.size() != 1 && !reference) throw new IllegalArgumentException("Выберите снимок, на котором ровно одно лицо.");
         Face face = faces.get(0);
+        for (Face candidate : faces) {
+            if (area(candidate.getBoundingBox()) > area(face.getBoundingBox())) face = candidate;
+        }
         Rect box = face.getBoundingBox();
         if (box.width() < 45 || box.height() < 45) {
             throw new IllegalArgumentException("Лицо слишком маленькое. Выберите портрет крупным планом.");
@@ -99,14 +162,14 @@ final class Recognition implements AutoCloseable {
         return Photos.square(source, new Rect(left, top, left + side, top + side), SIZE);
     }
 
+    private static long area(Rect box) {
+        return (long) box.width() * box.height();
+    }
+
     private float[] describe(Bitmap face) throws Exception {
         if (model == null) {
-            try (InputStream stream = assets.open("MobileFaceNet.tflite");
-                 ByteArrayOutputStream bytes = new ByteArrayOutputStream()) {
-                byte[] chunk = new byte[16384];
-                int count;
-                while ((count = stream.read(chunk)) != -1) bytes.write(chunk, 0, count);
-                byte[] weights = bytes.toByteArray();
+            try (InputStream stream = assets.open("MobileFaceNet.tflite")) {
+                byte[] weights = readBytes(stream);
                 ByteBuffer buffer = ByteBuffer.allocateDirect(weights.length).order(ByteOrder.nativeOrder());
                 buffer.put(weights).rewind();
                 model = new Interpreter(buffer, new Interpreter.Options().setNumThreads(2));
@@ -132,6 +195,14 @@ final class Recognition implements AutoCloseable {
         float[] embedding = new float[192];
         for (int i = 0; i < embedding.length; i++) embedding[i] = (output[0][i] + output[1][i]) / 2;
         return embedding;
+    }
+
+    private static byte[] readBytes(InputStream stream) throws java.io.IOException {
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        byte[] chunk = new byte[16384];
+        int count;
+        while ((count = stream.read(chunk)) != -1) bytes.write(chunk, 0, count);
+        return bytes.toByteArray();
     }
 
     private double cosine(float[] a, float[] b) {
